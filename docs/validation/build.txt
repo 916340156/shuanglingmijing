@@ -1,0 +1,70 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+PASS reject duplicate pad
+PASS independent pads
+PASS move and jump 0
+PASS move and jump 1
+PASS single controller transfer
+PASS disconnect
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+PASS suppress simultaneous mirror commands
+PASS dead zone
+PASS mixed keyboard and pad
+PASS pressure opens gate
+PASS no crushing at door
+PASS door closes after clearing
+PASS lever reopens
+PASS wrong-element skills rejected
+PASS correct elements activate
+PASS one rune insufficient
+PASS both runes required
+PASS resonance rejects reversed positions
+PASS resonance latches
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+stage 1 win (19.46898, 0.600833, 0.0) (20.81927, 0.600833, 0.0) gems [2, 2] time 3.90
+stage 2 win (20.6153, 1.400793, 0.0) (23.52756, 1.399737, 0.0) gems [2, 2] time 5.18
+stage 3 win (26.34059, 3.500824, 0.0) (27.87342, 3.500834, 0.0) gems [2, 2] time 19.57
+stage 4 win (25.39572, 1.200293, 0.0) (27.63483, 1.200269, 0.0) gems [2, 1] time 6.75
+stage 5 win (35.20774, 1.600838, 0.0) (36.88493, 1.600825, 0.0) gems [2, 2] time 11.75
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+stage 1 win (19.48405, 0.600275, 0.0) (20.87754, 0.600834, 0.0) gems [3, 3] time 5.92
+stage 2 win (21.47981, 1.40083, 0.0) (22.88267, 1.400834, 0.0) gems [3, 3] time 7.18
+stage 3 win (26.3495, 3.500833, 0.0) (27.8738, 3.500838, 0.0) gems [3, 3] time 19.57
+stage 4 win (25.42998, 1.200285, 0.0) (27.6384, 1.200288, 0.0) gems [3, 3] time 9.05
+stage 5 win (35.38225, 1.600834, 0.0) (36.83863, 1.600808, 0.0) gems [4, 4] time 13.72
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+PASS join and launch via simulated gamepads
+PASS pause freezes clock
+PASS resume
+PASS disconnect pauses
+PASS rebind new id
+PASS safe elements and matching gems
+PASS fire dies in water
+PASS both restart cleanly
+PASS frost dies in lava
+PASS one exit insufficient
+PASS win and timed star
+PASS save reload
+PASS next level
+PASS poison
+PASS keyboard D and Up independent
+PASS shift interaction
+PASS pad enters settings
+PASS rebind swaps button
+PASS pad exits menus
+PASS ice reset 0
+PASS freeze 0
+PASS ice reset 1
+PASS freeze 1
+PASS ice reset 2
+PASS freeze 2
+PASS ice reset 3
+PASS freeze 3
+PASS ice reset 4
+PASS freeze 4
+PASS ice reset 5
+PASS freeze 5
+PASS bounded tree after restart
+Failures: 0
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+Exported /workspace/elemental-duo/build/windows/ElementalDuo.exe
