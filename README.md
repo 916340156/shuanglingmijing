@@ -1,5 +1,7 @@
 # 双灵秘境 · Elemental Duo
 
+《双灵秘境》的后续开发统一在 [916340156/shuanglingmijing](https://github.com/916340156/shuanglingmijing) 仓库进行。主分支为 `main`，仓库根目录就是 Godot 项目根目录。请在这里修改源码、运行测试和提交变更。
+
 森林遗迹是第一章。两位玩家在同一屏幕上配合，或者由一人轮流操作两位精灵。游戏可离线运行。Windows 玩家解压独立版，双击 ElementalDuo.exe。操作速查见 tools/build/README.txt。
 
 ## 打开工程
